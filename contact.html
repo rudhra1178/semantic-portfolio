@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Get in touch with Rudhra S for web development collaborations, internships, and software projects.">
+  <meta name="author" content="Rudhra S">
+  <meta name="robots" content="index, follow">
+  <title>Contact | Rudhra S Portfolio</title>
+  <style>
+    a, button { display: inline-block; padding: 12px 8px; margin: 6px 0; }
+  </style>
+</head>
+</head>
+<body>
+  <a href="#main-content">Skip to main content</a>
+
+  <header role="banner">
+    <h1>Rudhra S</h1>
+    <nav aria-label="Primary Navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content" role="main">
+    <section aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact Me</h2>
+      <p id="form-instructions">All fields marked with an asterisk (<abbr title="required">*</abbr>) are required. Use the Tab key to navigate through the form.</p>
+
+      <form action="#" method="post" aria-describedby="form-instructions">
+        <fieldset>
+          <legend>Send a Direct Message</legend>
+
+          <div>
+            <label for="full-name">Full Name <span aria-hidden="true">*</span></label>
+            <input type="text" id="full-name" name="full-name" required aria-required="true" autocomplete="name">
+          </div>
+
+          <div>
+            <label for="email-address">Email Address <span aria-hidden="true">*</span></label>
+            <input type="email" id="email-address" name="email-address" required aria-required="true" autocomplete="email" aria-describedby="email-hint">
+            <small id="email-hint">Your email address will only be used to reply to your message.</small>
+          </div>
+
+          <div>
+            <label for="inquiry-topic">Inquiry Topic</label>
+            <select id="inquiry-topic" name="inquiry-topic">
+              <option value="project">Project Collaboration</option>
+              <option value="internship">Internship Opportunity</option>
+              <option value="general">General Question</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="message-body">Message <span aria-hidden="true">*</span></label>
+            <textarea id="message-body" name="message-body" rows="5" required aria-required="true"></textarea>
+          </div>
+
+          <div>
+            <button type="submit">Send Message</button>
+          </div>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <p>&copy; 2026 Rudhra S. All rights reserved.</p>
+  </footer>
+</body>
+</html>
